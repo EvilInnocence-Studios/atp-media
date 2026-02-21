@@ -1,0 +1,6 @@
+{
+    "core-shared": {
+        "repo": "atp-core-shared",
+        "branch": "main"
+    }
+}

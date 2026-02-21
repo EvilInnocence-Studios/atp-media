@@ -1,0 +1,17 @@
+{
+  "name": "atp-public",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "cloudfront": "node ./src/core-shared/cloudfront.js",
+    "install-custom": "node ./scripts/install-custom.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@aws-sdk/client-acm": "^3.993.0",
+    "@aws-sdk/client-cloudfront": "^3.993.0",
+    "@aws-sdk/credential-providers": "^3.993.0",
+    "dotenv": "^16.5.0"
+  }
+}
